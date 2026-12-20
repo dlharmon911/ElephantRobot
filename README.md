@@ -5,3 +5,6 @@ Hover over the image to see the robot version of the elephant. This project is b
 
 ## Screenshots
 [![Screenshot](screenshots/screenshot.png)](screenshots/screenshot.png)
+
+## License
+This project is licensed under the [MIT License](LICENSE.txt).
