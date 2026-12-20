@@ -5,21 +5,52 @@
       <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
       <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
     </Filter>
-    <Filter Include="Header Files">
-      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
-      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
-    </Filter>
     <Filter Include="Resource Files">
       <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
       <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
     </Filter>
-  </ItemGroup>
-  <ItemGroup>
-    <ClCompile Include="main.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
+    <Filter Include="Module Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Module Files\Partition Files">
+      <UniqueIdentifier>{e79a14aa-2015-4138-aa80-95e307b0e2b3}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <None Include="packages.config" />
+    <None Include="assets\shaders\fragment_shader.glsl">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="assets\shaders\vertex_shader.glsl">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="README.md" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="modules\elephant.ixx">
+      <Filter>Module Files</Filter>
+    </ClCompile>
+    <ClCompile Include="modules\partitions\e_app.ixx">
+      <Filter>Module Files\Partition Files</Filter>
+    </ClCompile>
+    <ClCompile Include="modules\partitions\e_common.ixx">
+      <Filter>Module Files\Partition Files</Filter>
+    </ClCompile>
+    <ClCompile Include="modules\partitions\e_constants.ixx">
+      <Filter>Module Files\Partition Files</Filter>
+    </ClCompile>
+    <ClCompile Include="modules\partitions\e_shader.ixx">
+      <Filter>Module Files\Partition Files</Filter>
+    </ClCompile>
+    <ClCompile Include="modules\partitions\e_assets.ixx">
+      <Filter>Module Files\Partition Files</Filter>
+    </ClCompile>
+    <ClCompile Include="modules\partitions\e_input.ixx">
+      <Filter>Module Files\Partition Files</Filter>
+    </ClCompile>
   </ItemGroup>
 </Project>

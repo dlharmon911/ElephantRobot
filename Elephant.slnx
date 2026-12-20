@@ -3,5 +3,7 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
+  <Project Path="../Allegro/Allegro.vcxproj" />
+  <Project Path="../Wind/Wind.vcxproj" />
   <Project Path="Elephant.vcxproj" />
 </Solution>
